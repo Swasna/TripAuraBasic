@@ -25,6 +25,22 @@ public class Destination implements Serializable {
     public String getDescription() {
         return description;
     }
+
+    
+
+
+    public void setId(int id) {
+        this.id = id;
+    }
+    public void setName(String name) {
+        this.name = name;
+    }
+    public void setLocation(String location) {
+        this.location = location;
+    }
+    public void setDescription(String description) {
+        this.description = description;
+    }
     @Override
     public String toString() {
         return "Destination [id=" + id + ", name=" + name + ", location=" + location + ", description=" + description
